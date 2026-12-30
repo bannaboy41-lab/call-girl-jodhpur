@@ -3,9 +3,11 @@
 
 import { useEffect, useState } from "react";
 
+
 type Profile = {
   id: string;
   name: string;
+  city?: string;
   location: string;
   image: string;
   description: string;
@@ -89,11 +91,14 @@ export default function Home() {
 
     loadProfiles();
   }, []);
-const filteredProfiles =
+
+  const filteredProfiles =
   selectedCity === "All Cities"
     ? profiles
-    : profiles.filter(
-        (profile) => profile.city === selectedCity
+    : profiles.filter((profile) =>
+        profile.city
+          ? profile.city.toLowerCase() === selectedCity.toLowerCase()
+          : profile.location.toLowerCase().includes(selectedCity.toLowerCase())
       );
   return (
     <main>
