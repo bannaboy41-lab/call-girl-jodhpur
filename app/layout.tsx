@@ -66,9 +66,9 @@ export const metadata: Metadata = {
 
   twitter: {
     card: "summary",
-    title: ""Call Grils Jodhpur | Call 9887502418",
+    title: "Call Grils Jodhpur | Call 9887502418",
     description:
-      Jodhpur Call Girls | Escorts in Jodhpur | Jodhpur Escort Girls Service It is hard to imagine that when visiting the historic Blue City of Jodhpur",
+      "Jodhpur Call Girls | Escorts in Jodhpur | Jodhpur Escort Girls Service It is hard to imagine that when visiting the historic Blue City of Jodhpur",
   },
 };
 
