@@ -18,7 +18,7 @@ export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
 
   title: {
-    default: "Call Grils Jodhpur | Call 9887502418",
+    default: "Call Girls Jodhpur | Call 9887502418",
     template: "%s | Call Girl Jodhpur",
   },
 
@@ -59,14 +59,14 @@ export const metadata: Metadata = {
     locale: "en_IN",
     url: siteUrl,
     siteName: "Call girl Jodhpur | Call 9887502418",
-    title: "Call Grils Jodhpur | Trusted | Secure",
+    title: "Call Girls Jodhpur | Trusted | Secure",
     description:
-      "Call Grils Jodhpur | Trusted | Secure",
+      "Call Girls Jodhpur | Trusted | Secure",
   },
 
   twitter: {
     card: "summary",
-    title: "Call Grils Jodhpur | Call 9887502418",
+    title: "Call Girls Jodhpur | Call 9887502418",
     description:
       "Jodhpur Call Girls | Escorts in Jodhpur | Jodhpur Escort Girls Service It is hard to imagine that when visiting the historic Blue City of Jodhpur",
   },
